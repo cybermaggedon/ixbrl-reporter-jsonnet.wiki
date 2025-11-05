@@ -26,7 +26,8 @@ _This is going to create a sub-directory below the current directory and populat
 git clone https://github.com/cybermaggedon/ixbrl-reporter.git
 git clone https://github.com/cybermaggedon/ixbrl-reporter-jsonnet.git
 ```
-* checkout known compatible working versions of both projects
+* checkout known compatible working versions of both projects\
+_please ignore warnings about a detached HEAD_
 ```
 cd ixbrl-reporter-jsonnet
 git checkout v1.1.0
@@ -41,8 +42,11 @@ pip install .
 * generate the configuration (json) and the accounts (ixbrl)
 ```
 cd ../ixbrl-reporter-jsonnet
-jsonnet -J . real-world/accts.jsonnet -o example-accts.json
-ixbrl-reporter example-accts.json report ixbrl > example-ct.xhtml
+
+
+jsonnet example-ct/example-ct.jsonnet -J . -o example-ct.json
+sed -i -E 's/(kind.*)(gnucash)/\1piecash/g' example-ct.json
+ixbrl-reporter example-ct.json report ixbrl > example-ct.xhtml
 ```
 voila
 
