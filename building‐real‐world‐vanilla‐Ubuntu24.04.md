@@ -51,3 +51,8 @@ should report\
 "real-world.gnucash: SQLite 3.x database..."\
 not "real-world.gnucash: gzip compressed data..."
 
+## Versions
+* Ubuntu 24.04 (Oct 2025)
+* Python 3.12.3
+* ixbrl-reporter v1.2.0
+* ixbrl-reporter-jsonnet v1.1.0
