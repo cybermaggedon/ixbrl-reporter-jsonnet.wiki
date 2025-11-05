@@ -1,6 +1,11 @@
 # Building the Real World example within Ubuntu 24.04
 _motivation is to demonstrate that real world will build in situ_
 
+* Follow the instructions found here: [[InitialJsonnetExampleOnUbuntu24.04‐CT]]
+
+continuing in the bash shell
+
+
 * download gnucash and its python3 bindings, also sqlite3 support
 ```
 sudo apt-get install gnucash python3-gnucash
