@@ -39,11 +39,10 @@ git checkout v1.2.0
 ```
 pip install .
 ```
-* generate the configuration (json) and the accounts (ixbrl)
+* generate the configuration (json) and the accounts (ixbrl)\
+_the sed command is required as a minor workaround_
 ```
 cd ../ixbrl-reporter-jsonnet
-
-
 jsonnet example-ct/example-ct.jsonnet -J . -o example-ct.json
 sed -i -E 's/(kind.*)(gnucash)/\1piecash/g' example-ct.json
 ixbrl-reporter example-ct.json report ixbrl > example-ct.xhtml
@@ -58,3 +57,8 @@ firefox example-ct.xhtml
 ```
 deactivate
 ```
+## Versions
+* Ubuntu 24.04 (Oct 2025)
+* Python 3.12.3
+* ixbrl-reporter v1.2.0
+* ixbrl-reporter-jsonnet v1.1.0
