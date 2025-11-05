@@ -38,6 +38,11 @@ Now save as SQLite
 * Accept 'yes' to the warning 'Are you sure you want to overwrite it?'
 * close GnuCash
 
+* Activate this virtual environment:
+```
+source ../.venv/bin/activate
+```
+
 * build the report of the accounts
 ```
 make -f Makefile.real-world
