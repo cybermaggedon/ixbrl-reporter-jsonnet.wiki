@@ -49,7 +49,7 @@ source ../.venv/bin/activate
 make -f Makefile.real-world
 ```
 
-# issues
+# Potential Issues
 
 Exception: Database 'sqlite:///real-world/real-world.gnucash' does not exist (please use create_book to create GnuCash books from scratch).
 
