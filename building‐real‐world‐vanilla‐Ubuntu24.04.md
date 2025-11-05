@@ -54,7 +54,7 @@ make -f Makefile.real-world
 Exception: Database 'sqlite:///real-world/real-world.gnucash' does not exist (please use create_book to create GnuCash books from scratch).
 
 Suggest the created file is not SQLITE.  Have you installed gnucash support for saving as SQLITE?\
-As a check: Try running the linux command:\
+As a check: Try running the linux command:
 ```
 file real-world.gnucash
 ```
