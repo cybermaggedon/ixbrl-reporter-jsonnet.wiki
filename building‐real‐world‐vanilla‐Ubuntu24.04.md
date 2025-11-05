@@ -21,6 +21,7 @@ deactivate
 * demonstrate without changing the input file that it works.\
 _caveat: gnucash support for sqlite needs to have been loaded_
 ```
+cd real-world/create-accounts
 ./construct-accounts
 ```
 * Use gnucash on the compressed-XML file created, to save it in SQLite format.
