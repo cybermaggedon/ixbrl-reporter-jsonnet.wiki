@@ -12,13 +12,16 @@ git clone ... ixbrl-reporter-jsonnet.git
 cd ixbrl-reporter-jsonnet
 git clone https://github.com/yugui/jsonnetunit.git
 ```
-* run all the tests
+* run all the tests (to confirm they pass before you start)
 ```
 ./run_tests.sh all
 ```
-* optionally run a sub set eg integration
+* optionally run a sub-set eg integration
 ```
 ./run_tests.sh integration
 ```
+* Make changes
+* run the tests
+* create a pull request
 # Notes
-None of the test (2025) require a python environment
+* None of the test (2025) require a python environment
