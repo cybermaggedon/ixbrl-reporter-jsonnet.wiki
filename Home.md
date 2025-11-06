@@ -12,3 +12,5 @@ _These are procedures relating to specific targets_
 # Producing your own accounts
 see the page **ixbrl‐reporter-for-UK-filing** - Provides notes from a user on their recommended route
 
+# Contributing
+* [Contributing procedure](ContributingToCodeBase) - fork, update, test, Pull request
