@@ -35,12 +35,17 @@ local current_year = 2024;
 ...
 	"date": "" + current_year + "-09-01",
 	"periods": [
-	  {	
-		# This is one title shown on both P&L and Tax Calc eg "22/2023"
-		"name": "" + ((current_year-2)-2000) + "/" + (current_year-1), 
-		# This is one title shown on both P&L and Tax Calc eg "2023"
-		//"name": "" + (current_year-1), 
-		"start": "" + (current_year-2) + "-09-01",
-		"end": "" + (current_year-1) + "-08-31"
-	  },
+	    {
+	      "name": "" + current_year,
+	      "start": "" + (current_year-1) + "-09-01",
+	      "end": "" + current_year + "-08-31"
+	    },
+	    {
+	       # This is one title shown on both P&L and Tax Calc eg "22/2023"
+	       "name": "" + ((current_year-2)-2000) + "/" + (current_year-1), 
+	       # This is one title shown on both P&L and Tax Calc eg "2023"
+	       //"name": "" + (current_year-1), 
+	       "start": "" + (current_year-2) + "-09-01",
+	       "end": "" + (current_year-1) + "-08-31"
+	    },
 ```
