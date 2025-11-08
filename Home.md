@@ -11,6 +11,7 @@ _These are procedures relating to specific targets_
 
 # Producing your own accounts
 see the page **ixbrl‐reporter-for-UK-filing** - Provides notes from a user on their recommended route
-
+# Customisations
+* [Corporation Tax - metadata.jsonnet current year handling opportunity] - make changing the year less error prone
 # Contributing
 * [Contributing procedure](ContributingToCodeBase) - fork, update, test, Pull request
