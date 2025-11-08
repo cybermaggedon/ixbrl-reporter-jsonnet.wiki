@@ -7,7 +7,7 @@ eg
 local current_year = 2024;
 ```
 
-### Tax Calculation Titles 2023 2024
+### Tax Calculation Titles "2023   2024"
 If you want the Detailed P&L and 'Tax Calculation' page titles to read 2023 2024\
 You could format the string as below
 ```
@@ -16,7 +16,7 @@ local current_year = 2024;
 		# This is one title shown on both P&L and Tax Calc eg "2023"
 		"name": "" + (current_year-1), 
 ```
-### Tax Calculation Titles 22/2023 23/2024
+### Tax Calculation Titles "22/2023    23/2024"
 If you want the Detailed P&L and 'Tax Calculation' page titles to read 22/2023 23/2024\
 You could format the string as below
 ```
