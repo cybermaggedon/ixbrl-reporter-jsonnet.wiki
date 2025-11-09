@@ -10,7 +10,8 @@ _These are procedures relating to specific targets_
 * [Building the supplied Real-World](building‐real‐world‐vanilla‐Ubuntu24.04) - exercising the unchanged real world template
 
 # Producing your own accounts
-see the page **ixbrl‐reporter-for-UK-filing** - Provides notes from a user on their recommended route
+see the page **ixbrl‐reporter-for-UK-filing** - Provides notes from a user on their recommended route\
+_(The page needs to be renamed, ideally with no spaces or special characters in the name please)_
 # Customisations
 * [[Corporation Tax - metadata.jsonnet current year handling opportunity]] - make changing the year less error prone
 * [[Corporation Tax - removing a Profit and Loss cost line]] - Reducing clutter from the P&L report
