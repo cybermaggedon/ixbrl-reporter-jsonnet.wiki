@@ -30,7 +30,7 @@ git clone https://github.com/cybermaggedon/ixbrl-reporter-jsonnet.git
 _please ignore warnings about a detached HEAD_
 ```
 cd ixbrl-reporter-jsonnet
-git checkout v1.1.0
+git checkout v1.2.1
 cd ..
 cd ixbrl-reporter
 git checkout v1.2.0
