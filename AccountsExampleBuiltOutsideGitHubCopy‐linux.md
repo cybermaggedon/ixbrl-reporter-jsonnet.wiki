@@ -61,4 +61,4 @@ The makefile is only relevant to Linux due to dependency on _sed_ tool for searc
 * Ubuntu 24.04 (Oct 2025)
 * Python 3.12.3
 * ixbrl-reporter v1.2.0
-* ixbrl-reporter-jsonnet v1.1.0
+* ixbrl-reporter-jsonnet v1.2.1
