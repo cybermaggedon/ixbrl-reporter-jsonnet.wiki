@@ -30,7 +30,7 @@ git clone https://github.com/cybermaggedon/ixbrl-reporter-jsonnet.git
 _please ignore warnings about a detached HEAD_
 ```
 cd ixbrl-reporter-jsonnet
-git checkout v1.2.1
+git checkout v1.2.2
 cd ..
 cd ixbrl-reporter
 git checkout v1.2.0
@@ -40,12 +40,9 @@ git checkout v1.2.0
 pip install .
 ```
 * generate the configuration (json) and the accounts (ixbrl)\
-_the sed command is required as a minor workaround_
 ```
 cd ../ixbrl-reporter-jsonnet
-jsonnet example-ct/example-ct.jsonnet -J . -o example-ct.json
-sed -i -E 's/(kind.*)(gnucash)/\1piecash/g' example-ct.json
-ixbrl-reporter example-ct.json report ixbrl > example-ct.xhtml
+make -f Makefile.example-ct
 ```
 voila
 
@@ -61,4 +58,4 @@ deactivate
 * Ubuntu 24.04 (Oct 2025)
 * Python 3.12.3
 * ixbrl-reporter v1.2.0
-* ixbrl-reporter-jsonnet v1.2.1
+* ixbrl-reporter-jsonnet v1.2.2
