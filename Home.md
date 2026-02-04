@@ -26,6 +26,6 @@ see the page [ixbrl‐reporter-for-UK-filing](ixbrl‐reporter-for-UK-filing) - 
 
 # Customisations
 * [[Corporation Tax - metadata.jsonnet current year handling opportunity]] - make changing the year less error prone
-* [[Corporation Tax - removing a Profit and Loss cost line]] - Reducing clutter from the P&L report
+* [[Remove a Profit and Loss cost line from Corporation Tax]] - Reducing clutter from the P&L report
 # Contributing
 * [Contributing procedure](ContributingToCodeBase) - fork, update, test, Pull request
