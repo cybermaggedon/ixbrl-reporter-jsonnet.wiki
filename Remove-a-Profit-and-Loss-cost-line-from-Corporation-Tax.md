@@ -16,7 +16,6 @@ using the example real_world/mapping-ct.jsonnet
 //          "telecoms",
             "travel",
 ...
-
 ```
 NB If there is a monetary value associated with the account removed, the 'Total costs' figure reported will no longer include it.
 
