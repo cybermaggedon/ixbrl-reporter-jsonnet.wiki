@@ -29,5 +29,7 @@ see the page [ixbrl‐reporter-for-UK-filing](ixbrl‐reporter-for-UK-filing) - 
 * [[Remove a Profit and Loss cost line from Corporation Tax]] - Reducing clutter from the P&L report
 * [[Adding a constant value]] - add a 'True' value declaration to front page
 * [[Adding a page]] - add an extra page to a Corporation Tax report
+# Issues
+* [[ixbrl reporter error messages]]
 # Contributing
 * [Contributing procedure](ContributingToCodeBase) - fork, update, test, Pull request
