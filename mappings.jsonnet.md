@@ -55,9 +55,16 @@ Looks like any tag mentioned here appears on the **Detailed Profit-and-Loss** pa
 ...
 	],
 ```
-## Notes	
+## Notes
+### Tag syntax
 Tags that are a single word do not need to be quoted, but ones with a '-' do.  eg
 ```
 salaries: [
 "salaries-expense": [
 ```
+### Accumulations
+Gnucash accumulates the totals of sub-accounts.  These accumulations are not available to mappings.jsonnet.\
+so\
+Assets does not contain the figure seen in\
+Assets::Current Assets\
+If you want to accumulate the sub-accounts of Assets - you have to do this yourself
