@@ -78,3 +78,17 @@ A lot of the line items are accumulated in the default mapping.
 ## lib/frs102/frc102-computations.jsonnet
 Various computations reference to the line items and computations
 
+### Gotcha
+Two examples
+```
+lib/frs102/frc102-computations.jsonnet:    accts.line("trade-creditors", "Trade Creditors").at_end(),
+lib/frs102/frc102-computations.jsonnet:    accts.sum("provisions-for-liabilities", "Provisions For Liabilities")
+```
+* trade-creditors is a line from the Gnucash file
+* provisions-for-liabilities is the accumulation of lines.  It cannot be directly looked up from the Gnucash file.\
+So the following is invalid
+```
+	"provisions-for-liabilities": [
+	    "Liabilities:Current Liabilities:Directors Loan Account",
+        ],
+```
