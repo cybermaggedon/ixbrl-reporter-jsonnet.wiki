@@ -68,3 +68,12 @@ so\
 Assets does not contain the figure seen in\
 Assets::Current Assets\
 If you want to accumulate the sub-accounts of Assets - you have to do this yourself
+
+# How is it used
+
+## lib/default-mapping.jsonnet
+A lot of the line items are accumulated in the default mapping.
+
+## lib/frs102/frc102-computations.jsonnet
+Various computations reference to the line items and computations
+
