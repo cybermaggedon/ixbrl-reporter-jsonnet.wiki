@@ -1,3 +1,4 @@
+# Elements
 There are two elements: 
 ## line_inputs
  maps lines to Gnucash accounts\
