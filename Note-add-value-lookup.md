@@ -50,7 +50,7 @@ In the metadata file the end of the accounting associative-array was modified to
     "accounting": {
 ...
         "directors-report-signing-officer": "director1",
-	"depreciation-percentage": 18,
+        "depreciation-percentage": 18,
     }
 }
 ```
