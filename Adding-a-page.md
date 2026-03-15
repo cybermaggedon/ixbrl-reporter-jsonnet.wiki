@@ -1,7 +1,7 @@
 
 The aim is to add a page of IR35 calculations.
-This will have Earnings and expenses.  These will also be a part of the tax calculation
-The page will also have a fixed boolean declaration that IR35 is applicable.
+> This will have Earnings and expenses.  These will also be a part of the tax calculation\
+> The page will also have a fixed boolean declaration that IR35 is applicable.
 
 ## Where to set fixed values
 
@@ -15,7 +15,7 @@ in metadata-ct.jsonnet
     }
 }
 ```
-The above defines _metadata.tax.off-payroll-working-applicable_ and is used by 
+The above defines _metadata.tax.off-payroll-working-applicable_ and is used later on, on the new page, by
 ```
 		    {
 			"id": "off-payroll-working-applicable",
@@ -23,47 +23,62 @@ The above defines _metadata.tax.off-payroll-working-applicable_ and is used by
 			"key": "metadata.tax.off-payroll-working-applicable"
 		    },
 ```
-## looking at real-world/real-world/corptax.jsonnet
-This analyses an example of a similar page ("research-dev-enhanced-expenditure")
+## in corptax.jsonnet
 
-It also analyses an example of a definition in uk-corptax.libsonnet, which is research-dev-enhanced-expenditure
+### Define where the new page is added on the report
+```
+// This block defines the report structure.  This structure describes an
+...
+local elts = {
+...
+    "elements": [
+	{
+...
+	    // Elements in composite
+	    "elements": [
+...
+		{
+		    "element": "tax-chargeable"
+		},
+		// New page added after tax chargeable
+		{
+		    "element": "off-payroll-working"
+		},
+...
+	    ]
+	}
+    ]
+};
+```
+
+### Import the new local page
 ```
 local l = import "lib/uk-corptax.libsonnet";
 ...
-// This block defines the report structure.  
-local elts = {
+// Accounts object
+local accts = {
 ...
-    // Report elements
-    "elements": [
-        {
+    metadata: import "metadata-ct.jsonnet",
 
-            // Composite: a container for multiple elements
-            "element": "composite",
+    // This overrides the standard library object loaded at the start
+    // with local customisation
+    library:: l + {
+
+        // This adds a new element kind to the report, 'off-payroll-working'
+        // which is loaded from a local file
+        components +: {
+            "off-payroll-working"(c)::
+                local obj = import "off-payroll-working.jsonnet";
+                obj.element(c),
+        },
 ...
-            // Elements in composite
-            "elements": [
-...
-               {
-                   "element": "research-dev-enhanced-expenditure"
-               },
+	accounts +: import "mapping-ct.jsonnet",
+    },
 ```
 
-## in ixbrl-reporter-jsonnet/lib/uk-corptax.libsonnet
 
-it defines components, for example
-```
-base + {
-    components:: {
-...
-        "research-dev-enhanced-expenditure"(c)::
-            local obj =
-                import "uk-corptax/research-dev-enhanced-expenditure.libsonnet";
-            obj.element(c),
-```
-
-The library needing to be extended is located in ixbrl-reporter-jsonnet/lib/uk-corptax
-
-## Page added
+## Define the file off-payroll-working.jsonnet 
+_A local file which defines the contents of the page_
 ```
 {
     element(c):: {
