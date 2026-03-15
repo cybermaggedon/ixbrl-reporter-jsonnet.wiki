@@ -98,8 +98,20 @@ _A local file which defines the contents of the page_
 			"key": "metadata.tax.off-payroll-working-applicable"
 		    },
 
-//tax-nic-deductions-off-payroll-working
-//PAYE and employee NI deductions
+
+		    //gross-turnover-off-payroll-working",
+		    {
+			"id": "gross-turnover-off-payroll-working",
+			"kind": "computation",
+			"description": "Gross Turnover Off Payroll Working",
+			"field": "-",
+			"context": "report-period",
+			"computation": "gross-turnover-off-payroll-working",
+			"period-config": "metadata.tax.period"
+		    },
+
+		    //tax-nic-deductions-off-payroll-working
+		    //PAYE and employee NI deductions
 		    {
 			"id": "tax-nic-deductions-off-payroll-working",
 			"kind": "computation",
@@ -111,21 +123,18 @@ _A local file which defines the contents of the page_
 		    },
 
 
-//gross-turnover-off-payroll-working",
+
+		    //net-turnover-off-payroll-working
+		    // This is the sum of gross-turnover less tax-nic-deductions
 		    {
-			"id": "gross-turnover-off-payroll-working",
+			"id": "net-turnover-off-payroll-working",
 			"kind": "computation",
-			"description": "Gross Turnover Off Payroll Working",
+			"description": "Net Turnover Off Payroll Working",
 			"field": "-",
 			"context": "report-period",
-			"computation": "gross-turnover-off-payroll-working",
+			"computation": "net-turnover-off-payroll-working",
 			"period-config": "metadata.tax.period"
 		    },
-
-
-//net-turnover-off-payroll-working
-// This is the sum of gross-turnover less tax-nic-deductions
-// TODO Not sure if this is needed.
 
         ]
       }
