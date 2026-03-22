@@ -22,7 +22,8 @@ _These are procedures relating to specific targets_
 * [Building the supplied Real-World](building‐real‐world‐vanilla‐Ubuntu24.04) - exercising the unchanged real world template
 
 # Producing your own accounts
-see the page [ixbrl‐reporter-for-UK-filing](ixbrl‐reporter-for-UK-filing) - Provides notes from a user on their recommended route
+* See [The Overview of the Process](OverviewOfTheProcess)
+* see the page [ixbrl‐reporter-for-UK-filing](ixbrl‐reporter-for-UK-filing) - Provides notes from a user on their recommended route
 
 # Customisations
 * [[Corporation Tax - metadata.jsonnet current year handling opportunity]] - make changing the year less error prone
