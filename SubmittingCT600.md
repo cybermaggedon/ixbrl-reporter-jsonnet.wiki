@@ -90,6 +90,9 @@ Tip: Use ct600-fill tool to see hierarchy - Chapter and section.
 The above message is actually complaining about the contents of the table in the section called _Tax Calculation_ in the CT600.\
 In 2025 this was box 330 and 380 on the CT600.
 
+# Corporation Tax XHTML Errors
+These are [rejections issued by the HMRC servce](CorpTaxXHTMLSubmissionErrors)
+
 
 # Resources
 Google [Corporation Tax online service validation rules](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://assets.publishing.service.gov.uk/media/6627a971838212a903a7e617/CT-online-valid-rules-v1.17a.odt&ved=2ahUKEwjY8-GK_pyTAxUPUEEAHTBbM5gQFnoECA0QAQ&usg=AOvVaw13ucGwwAZnAqzwq3tYJ5CU)
