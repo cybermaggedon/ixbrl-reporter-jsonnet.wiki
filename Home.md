@@ -31,5 +31,7 @@ see the page [ixbrl‐reporter-for-UK-filing](ixbrl‐reporter-for-UK-filing) - 
 * [[Adding a page]] - add an extra page to a Corporation Tax report
 # Issues
 * [[ixbrl reporter error messages]]
+# Validating the ixbrl tags embedded in the XHTML output document
+* [Dumping out the contained ixbrl tags with ixbrl-dump (part of ixbrl-parse)](https://github.com/cybermaggedon/ixbrl-parse/wiki/xhtml_validation)
 # Contributing
 * [Contributing procedure](ContributingToCodeBase) - fork, update, test, Pull request
