@@ -33,5 +33,7 @@ see the page [ixbrl‐reporter-for-UK-filing](ixbrl‐reporter-for-UK-filing) - 
 * [[ixbrl reporter error messages]]
 # Validating the ixbrl tags embedded in the XHTML
 * [Dumping out the contained ixbrl tags with ixbrl-dump (part of ixbrl-parse)](https://github.com/cybermaggedon/ixbrl-parse/wiki/xhtml_validation)
+# Tricks
+* [Avoiding storing your HMRC Corporation Tax submission passwords in version control](https://github.com/cybermaggedon/ixbrl-reporter-jsonnet/wiki/corp_tax_passwords_and_version_control) (eg git or subversion)
 # Contributing
 * [Contributing procedure](ContributingToCodeBase) - fork, update, test, Pull request
