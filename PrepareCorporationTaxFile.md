@@ -1,1 +1,46 @@
+# Process Validation
+_This section allows you to gain confidence that your installation is working and shows you how to build the boilerplate examples_
+
+## Ubuntu
+* [Install ixbrl-reporter and jsonnet extension  Ubuntu](ixbrl‐reporter‐jsonnetInstallUbuntu)
+
+Become familiar with building an example outside the GitHub controlled software
+* [Recommended approach to work outside the GitHub controlled files](chExampleBuildOutsideGitHubUbuntu)
+
+## Mac
 TBA
+## Windows
+TBA
+# Process
+* _This section assumes you have the infrastructure, and is for building your own_
+* _This assumes your workings are in folder external to the downloaded github ixbrl-reporter-jsonnet_
+* _assumes your workings are in a folder my-accounts.  It assumes both corporation tax files and accounts files are within this one directory structure_
+* _assumes you have based your my-accounts on the ixbrl-reporter-jsonnet/Makefile.real-world and its dependent files_
+
+Assuming you have a makefile called Makefile and a rule
+> accts-ct.xhtml:
+```
+make -f Makefile  JSONNET_DATA=../ixbrl-reporter-jsonnet  accts-ct.xhtml
+```
+## Viewing Output
+* to view them in firefox
+```
+firefox accts-ct.xhtml
+```
+
+## Assumptions
+
+~/dev/accounts-ixbrl/my-accounts
+> contains\
+> gnucash file, Makefile
+
+~/dev/accounts-ixbrl/my-accounts/my_accounts 
+> contains\
+> accts-ch.jsonnet  comps-ct.jsonnet    mapping-ct.jsonnet   signature.jsonnet\
+> accts-ct.jsonnet  logo.jsonnet        metadata-ch.jsonnet\
+> comps-ch.jsonnet  mapping-ch.jsonnet  metadata-ct.jsonnet
+
+
+
+# See Also
+**TBA links to making customisations**
