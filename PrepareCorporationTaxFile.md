@@ -41,6 +41,22 @@ firefox accts-ct.xhtml
 > comps-ch.jsonnet  mapping-ch.jsonnet  metadata-ct.jsonnet
 
 
+Folder or directory structure looks like
+```mermaid
+---
+config:
+  look: handDrawn
+  theme: neutral
+---
+graph TD;
+top[Containing directory]
+top-->my-accounts;
+top --> ixbrl-reporter;
+top --> ixbrl-reporter-jsonnet;
+top --> ixbrl-parse;
+top --> ct600;
+top --> ct600-fill;
+```
 
 # See Also
 **TBA links to making customisations**
