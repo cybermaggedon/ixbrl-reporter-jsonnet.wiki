@@ -4,6 +4,22 @@ _The motivation is to be able to download the latest GitHub version without chan
 * Follow the instructions found here: [[InitialJsonnetExampleOnUbuntu24.04‐CT]]
 
 continuing in the bash shell
+```mermaid
+---
+config:
+  look: handDrawn
+  theme: neutral
+---
+graph TD;
+top[Containing directory]
+top-->my-accounts;
+top --> ixbrl-reporter;
+top --> ixbrl-reporter-jsonnet;
+top --> ixbrl-parse;
+top --> ct600;
+top --> ct600-fill;
+```
+The intention is to achieve the above directory structure
 * make a directory; in the directory above ixbrl-reporter-jsonnet and copy across the example files\
 _assuming the current directory is ixbrl-reporter-jsonnet_
 ```
