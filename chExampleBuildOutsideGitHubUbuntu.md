@@ -23,9 +23,9 @@ The intention is to achieve the above directory structure
 * make a directory; in the directory above ixbrl-reporter-jsonnet and copy across the example files\
 _assuming the current directory is ixbrl-reporter-jsonnet_
 ```
-mkdir ../example-accts
-cp -R   example-accts   example2.gnucash  Makefile.example-accts  ../example-accts  # -R means recursive copy
-cd ../example-accts
+mkdir ../my-accounts
+cp -R   example-accts   example2.gnucash  Makefile.example-accts  ../my-accounts  # -R means recursive copy
+cd ../my-accounts
 ```
 * Build the ixbrl accounting report
 ```
