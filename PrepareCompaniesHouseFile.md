@@ -2,7 +2,7 @@
 _This section allows you to gain confidence that your installation is working and shows you how to build the boilerplate examples_
 
 ## Ubuntu
-* [Install ixbrl-reporter and jsonnet extension  Ubuntu](InstallIxbrlReporterUbuntu)
+* [Install ixbrl-reporter and jsonnet extension  Ubuntu](ixbrl‐reporter‐jsonnetInstallUbuntu)
 
 Become familiar with building an example outside the GitHub controlled software
 * [Recommended approach to work outside the GitHub controlled files](chExampleBuildOutsideGitHubUbuntu)
