@@ -39,8 +39,8 @@ firefox accts.xhtml
 
 ~/dev/accounts-ixbrl/my-accounts/my_accounts 
 > contains\
-> > accts.jsonnet        comps-ct.jsonnet   mapping-accts.jsonnet  metadata-ct.jsonnet\
-> > comps-accts.jsonnet  corptax.jsonnet   logo.jsonnet     mapping-ct.jsonnet\
+> > accts.jsonnet           mapping-accts.jsonnet  \
+> > comps-accts.jsonnet   logo.jsonnet     \
 > > metadata.jsonnet     signature.jsonnet
 
 ~/dev/accounts-ixbrl/my-accounts/real-world
