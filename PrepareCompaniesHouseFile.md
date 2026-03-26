@@ -15,8 +15,7 @@ TBA
 
 # Process
 * _This section assumes you have the infrastructure, and is for building your own_
-* _This assumes your workings are in folder external to the downloaded github ixbrl-reporter-jsonnet_
-* _assumes your workings are in a folder my-accounts.  It assumes both companies house files and accounts files are within this one directory structure_
+* _assumes your workings are in a folder my-accounts.  It assumes companies house files are in a sub-directory called my_accounts_
 * _assumes you have based your my-accounts on the ixbrl-reporter-jsonnet/examples/my-accounts and its dependent files_
 
 Assuming you have a makefile called Makefile and a rule
@@ -35,7 +34,7 @@ firefox accts.xhtml
 
 ~/dev/accounts-ixbrl/my-accounts
 > contains\
-> gnucash file, Makefile
+>  Makefile
 
 ~/dev/accounts-ixbrl/my-accounts/my_accounts 
 > contains\
