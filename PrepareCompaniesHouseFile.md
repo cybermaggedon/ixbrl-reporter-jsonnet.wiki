@@ -16,17 +16,17 @@ TBA
 * _This section assumes you have the infrastructure, and is for building your own_
 * _This assumes your workings are in folder external to the downloaded github ixbrl-reporter-jsonnet_
 * _assumes your workings are in a folder my-accounts.  It assumes both companies house files and accounts files are within this one directory structure_
-* _assumes you have based your my-accounts on the ixbrl-reporter-jsonnet/Makefile.real-world and its dependent files_
+* _assumes you have based your my-accounts on the ixbrl-reporter-jsonnet/examples/my-accounts and its dependent files_
 
 Assuming you have a makefile called Makefile and a rule
-> accts-ch.xhtml:
+> accts.xhtml:
 ```
-make -f Makefile  JSONNET_DATA=../ixbrl-reporter-jsonnet  accts-ch.xhtml
+make -f Makefile  JSONNET_DATA=../ixbrl-reporter-jsonnet  accts.xhtml
 ```
 ## Viewing Output
 * to view them in firefox
 ```
-firefox accts-ch.xhtml
+firefox accts.xhtml
 ```
 
 
@@ -38,9 +38,14 @@ firefox accts-ch.xhtml
 
 ~/dev/accounts-ixbrl/my-accounts/my_accounts 
 > contains\
-> accts-ch.jsonnet  comps-ct.jsonnet    mapping-ct.jsonnet   signature.jsonnet\
-> accts-ct.jsonnet  logo.jsonnet        metadata-ch.jsonnet\
-> comps-ch.jsonnet  mapping-ch.jsonnet  metadata-ct.jsonnet
+> > accts.jsonnet        comps-ct.jsonnet   mapping-accts.jsonnet  metadata-ct.jsonnet\
+> > comps-accts.jsonnet  corptax.jsonnet   logo.jsonnet     mapping-ct.jsonnet\
+> > metadata.jsonnet     signature.jsonnet
+
+~/dev/accounts-ixbrl/my-accounts/real-world
+> contains\
+> real-world.gnucash
+
 
 Folder or directory structure looks like
 ```mermaid
@@ -57,6 +62,8 @@ top --> ixbrl-reporter-jsonnet;
 top --> ixbrl-parse;
 top --> ct600;
 top --> ct600-fill;
+my-accounts-->real-world;
+my-accounts-->my_accounts;
 ```
 
 # See Also
