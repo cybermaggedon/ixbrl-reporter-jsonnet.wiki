@@ -34,9 +34,11 @@ cd ../my-accounts
 ### Generate the example real-world.gnucash
 following the instructions
 
-**TBA**
-* The file real-world.gnucash needs to end up in a sub directory real-world. With a path of  my-accounts/real-world/real-world.gnucash
-* Please populate some dummy figures in the gnucash for years 1st Jan 2022, 1st Jan 2023 and 1st Jan 2024. eg Sales and Insurance.
+* First ensure we have the correct company accounts structure, as it is in gnucash. [The account structure was done December 2023 here](https://github.com/cybermaggedon/ixbrl-reporter-jsonnet/tree/9daa5e1c467aad0d41d84cec72c466533f666942/real-world). See subdirectory create-accounts and the python script within.
+
+* We need to have the directory “real-world” under the my-accounts directory.  So it looks like ./my-accounts/real-world/
+* The file real-world.gnucash needs to end up in the sub directory real-world. With a path of  my-accounts/real-world/real-world.gnucash
+* Please populate some dummy figures in the gnucash for years 1st Jan 2022, 1st Jan 2023 and 1st Jan 2024. eg Sales and Insurance, using any bank account.
 * Please assure the gnucash has finally had a Save As 'sqlite3' format.
 
 ### Build the ixbrl accounting report
