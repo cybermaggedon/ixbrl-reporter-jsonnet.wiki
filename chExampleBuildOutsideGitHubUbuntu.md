@@ -1,9 +1,12 @@
-# Companies House example built outside GitHub copy - Ubuntu 24.04
-_The motivation is to be able to download the latest GitHub version without changing or git-stashing your own files_
+# Building real-world in a folder outside the GitHub folder
+_building real-world remotely, and have the real-world files available as a template_\
+_The motivation is to be able to keep current with the latest GitHub versions of the ixbrl reporter etc without changing or git-stashing your own files_
+
+# Build real-world Companies House and Corporation Tax outside GitHub copy - Ubuntu 24.04
 
 * Follow the instructions found here: [[InitialJsonnetExampleOnUbuntu24.04‐CT]]
 
-continuing in the bash shell
+## The directory structure is going to look like
 ```mermaid
 ---
 config:
@@ -19,22 +22,34 @@ top --> ixbrl-parse;
 top --> ct600;
 top --> ct600-fill;
 ```
+## Populating my-accounts
 The intention is to achieve the above directory structure
 * make a directory; in the directory above ixbrl-reporter-jsonnet and copy across the example files\
 _assuming the current directory is ixbrl-reporter-jsonnet_
 ```
 mkdir ../my-accounts
-cp -R   example-accts   example2.gnucash  Makefile.example-accts  ../my-accounts  # -R means recursive copy
+cp -R examples/my-accounts/* ../my-accounts
 cd ../my-accounts
 ```
-* Build the ixbrl accounting report
+### Generate the example real-world.gnucash
+following the instructions
+
+**TBA**
+* The file real-world.gnucash needs to end up in a sub directory real-world. With a path of  my-accounts/real-world/real-world.gnucash
+* Please populate some dummy figures in the gnucash for years 1st Jan 2022, 1st Jan 2023 and 1st Jan 2024. eg Sales and Insurance.
+* Please assure the gnucash has finally had a Save As 'sqlite3' format.
+
+### Build the ixbrl accounting report
+_Please ignore SAWarnings when the xhtml is being built_
 ```
-make -f Makefile.example-accts  JSONNET_DATA=../ixbrl-reporter-jsonnet
+make -f Makefile  JSONNET_DATA=../ixbrl-reporter-jsonnet accts.xhtml
+make -f Makefile  JSONNET_DATA=../ixbrl-reporter-jsonnet corptax.xhtml
 ```
 
-* view the result
+* view the results
 ```
- firefox example-accts.xhtml
+firefox accts.xhtml
+firefox corptax.xhtml
 ```
 
 
