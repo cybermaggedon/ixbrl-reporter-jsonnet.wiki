@@ -59,14 +59,12 @@ top[Containing directory]
 top-->my-accounts;
 top --> ixbrl-reporter;
 top --> ixbrl-reporter-jsonnet;
-top --> ixbrl-parse;
-top --> ct600;
-top --> ct600-fill;
 my-accounts-->real-world;
 my-accounts-->my_accounts;
 ```
 
 # See Also
-**TBA links to making customisations**
-
-
+* [[Remove-a-Profit-and-Loss-cost-line-from-Corporation-Tax]]
+* [[Adding-a-constant-value]]
+* [[Adding-a-page]]
+* [Adding a note](Note-add-value-lookup) - includes how to reference to variables from the note
