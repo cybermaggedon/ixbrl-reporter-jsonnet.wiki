@@ -1,4 +1,4 @@
-# Process Validation
+# Process Setup
 _This section allows you to gain confidence that your installation is working and shows you how to build the boilerplate examples_
 
 ## Ubuntu
