@@ -2,31 +2,43 @@
 ## Initial test - get company info
 _This is harmless, and tests your credentials and access_
 
-Assure the file ch-filing-config.json contains...
+* Assuming you have your _accts.xhtml_ in a directory called _my-accounts/_ and _companies_house_filing/_ is a fellow child directory.
+* Assuming you have followed [PrepareCompaniesHouseFile], so have the Makefile and credentials subdirectory.
+* Assuming your python virtual environment (venv) is in the Containing directory.
 
-Of the three dates in the file, **made-up-date** has to be set to today's date.\
-The other dates don't seem to matter
-```
-    "made-up-date": "2026-02-04",
-```
-Check the following are set
-```
-    "test-flag": "0",
-    "package-reference": "4047",
+Folder or directory structure assumed to look like
+```mermaid
+---
+config:
+  look: handDrawn
+  theme: neutral
+---
+graph TD;
+top[Containing directory]
+top-->my-accounts;
+top-->companies-house-filing;
+top --> ixbrl-reporter;
+top --> ixbrl-reporter-jsonnet;
+my-accounts-->my_accounts;
+my-accounts-->credentials;
+my-accounts-->real-world;
 ```
 
 
-
-"presenter-id" is ?\
-"Your Companies House personal code" - **is used where**?
+In the file _my-accounts/credentials/ch-local-credentials.jsonnet_ set the following dates to today
+```
+    "made-up-date": "2026-03-26", // For initial test the made-up-date should all be today
+    "date-signed": "2026-03-26",
+    "date": "2026-03-26",
+```
+in a shell, run the following
+```
+cd my-accounts
+make -f Makefile ch-trial
+```
 
 **Tip:** The file _state.json_ is important as its contains a counter.  It should be stored safely with your config and preserved as the counter gets updated.
 
-## Command to Run
-_Assume in a Python Virtual environment (venv)_
-```
-python -m ch_filing  -c ../my-accounts/ch-filing-config.json --state ../my-accounts/state.json  --get-company-data
-```
 
 # Errors
 ## python: not found
