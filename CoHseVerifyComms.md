@@ -37,6 +37,13 @@ If you are using a python venv (virtual environment) - have you started it?
 Check your configuration to ensure the company number, and authentication code are correct.\
 The above is pretty self explanatory, though on a positive note: it did mean the python ran, and a connection was attempted.
 
+With the single sign-on change it was necessary to rerequest credentials.  This may be an annual task,  On the companies house website.\
+Find text like the following
+> **Using software to file with Companies House**\
+> You’ll need to [apply to file with Companies House using software](https://www.gov.uk/guidance/apply-to-file-with-companies-house-using-software). We’ll create your presenter account and give you a presenter ID and code.
+
+This [link](https://www.gov.uk/government/organisations/companies-house/about/about-our-services) was good in 2026
+
 ## Exception: Invalid testmode selected. You must use a test efiling presenter account and set the test mode.
 The above does indicate that authorisation succeeded.
 
