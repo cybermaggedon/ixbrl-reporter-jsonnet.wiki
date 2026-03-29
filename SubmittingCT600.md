@@ -41,6 +41,14 @@ _using the makefile outlined below_\
 or\
 ``` ct-trial-formatted ```
 
+# Live Submission
+_assuming the Makefile in examples/my-accounts is being used_
+```
+make corporation-tax-submission
+```
+Expect to see messages along with
+> Submission was successful.
+
 # Build Error messages
 ## ModuleNotFoundError: No module named 'ixbrl_parse' 
 [Install cybermaggedon's ixbrl_parse](https://github.com/cybermaggedon/ixbrl-parse/wiki/Install_Ubuntu_Linux)
