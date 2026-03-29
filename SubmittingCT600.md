@@ -68,7 +68,8 @@ The error messages don't seem to be about the XHTML, until the CT600 is correct.
 Cut and paste the XML into response.xml
 ```xmllint --format response.xml```
 
-Or do something like (unix)
+Or do something like (unix)\
+_assumes you have xmllint installed_
 ```
 make ct-trial|grep '<' | xmllint --format  -
 ```
