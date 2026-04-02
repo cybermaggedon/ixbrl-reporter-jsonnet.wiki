@@ -32,4 +32,4 @@ Use git to version control your files independently of the GitHub repo version
 * Ubuntu 24.04 (Oct 2025)
 * Python 3.12.3
 * ixbrl-reporter v1.2.0
-* ixbrl-reporter-jsonnet v1.2.2
+* ixbrl-reporter-jsonnet v1.2.3
