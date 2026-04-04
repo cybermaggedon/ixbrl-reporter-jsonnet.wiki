@@ -35,6 +35,30 @@ A single dimension, which is the 'business type', in this case 'Company'. <BR>
 <!-- ****************************************************** 
      ******************************************************  -->
 <details>
+<summary>Context: example ProfitLossPerAccounts</summary>
+<code>
+Entity: 12345678
+    Period: 2020-01-01 - 2020-12-31
+        Dimension: {...}BusinessTypeDimension = {...}Trade
+            Dimension: {...}LossReformDimension = {...}Post-lossReform
+                Dimension: {...}TerritoryDimension = {...}UK
+                - {...}ProfitLossPerAccounts: 1415.46 (GBP)
+</code>
+</details>
+
+<!-- ****************************************************** 
+     ******************************************************  -->
+<details>
+<summary>Context: time reference</summary>
+The time ref part of a context can be a point in time - common reference points are...<BR>
+The report date<BR>
+The end of an account period - asset values such as balance sheet items are reported on the final day of the period<BR>
+The period of an account period - P&L values are measured over a year<BR>
+</details>
+
+<!-- ****************************************************** 
+     ******************************************************  -->
+<details>
 <summary>Detailed analysis dimension</summary>
 See Anonymous dimension
 </details>
