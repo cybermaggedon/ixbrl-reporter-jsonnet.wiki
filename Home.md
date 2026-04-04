@@ -36,5 +36,7 @@ _These are procedures relating to specific targets_
 * [Dumping out the contained ixbrl tags with ixbrl-dump (part of ixbrl-parse)](https://github.com/cybermaggedon/ixbrl-parse/wiki/xhtml_validation)
 # Tricks
 * [Avoiding storing your HMRC Corporation Tax submission passwords in version control](https://github.com/cybermaggedon/ixbrl-reporter-jsonnet/wiki/corp_tax_passwords_and_version_control) (eg git or subversion)
+# IXBRL
+* [Terminology](ixbrlTerms)
 # Contributing
 * [Contributing procedure](ContributingToCodeBase) - fork, update, test, Pull request
