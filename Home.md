@@ -3,8 +3,8 @@ Welcome to the ixbrl-reporter-jsonnet wiki!
 # Warranty
 
 This code and documentation comes with no warranty whatsoever.  See the
-[LICENSE](../LICENSE) file for details.  The contributors to this document are
-not accountants, and this is not accounting advice.
+[LICENSE](../blob/master/LICENSE) file for details.  The contributors to this
+document are not accountants, and this is not accounting advice.
 
 It is possible that this code could be useful to you in meeting regulatory
 reporting requirements for your business.  It is also possible that the
